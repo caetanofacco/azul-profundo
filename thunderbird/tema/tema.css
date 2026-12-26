@@ -5,8 +5,10 @@ calendar-minimonth {
     --mmBoxBorderColor: #1f254f !important;
     --mmBoxItemColor: #1f254f !important;
     --mmDayColor: #d6ddf3 !important;
-    --mmDayOtherColor: #5f6ca8 !important;
-    --mmDayWeekColor: #7482b8 !important;
+    --mmDayOtherColor: #93a3d8 !important;
+    --mmDayTodayColor: #eef2ff !important;
+    --mmDaySelectedColor: #eef2ff !important;
+    --mmDayWeekColor: #9fb0e0 !important;
 }
 
 #folderTree li > .container > .name {
@@ -16,4 +18,22 @@ calendar-minimonth {
 #folderTree li.unread > .container > .name,
 #folderTree li.selected > .container > .name {
     color: #eef2ff;
+}
+
+.button-star {
+    stroke: #93a3d8;
+}
+
+tr[data-properties~="flagged"] .button-star {
+    fill: #f2b590;
+    stroke: #f2b590;
+}
+
+calendar-day-label[relation="today"],
+.day-column-selected .day-column-heading {
+    color: #a3b5ff !important;
+}
+
+#calendar-list > li > button.calendar-enable-button {
+    background: #010214 !important;
 }

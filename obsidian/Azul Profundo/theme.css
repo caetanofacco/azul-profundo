@@ -11,9 +11,9 @@
     --color-base-30: #141832;
     --color-base-35: #1f254f;
     --color-base-40: #3a4688;
-    --color-base-50: #7482b8;
-    --color-base-60: #8494cc;
-    --color-base-70: #9fb0e0;
+    --color-base-50: #93a3d8;
+    --color-base-60: #9fb0e0;
+    --color-base-70: #afbeea;
     --color-base-100: #d6ddf3;
 
     --color-red: #ff7b93;
@@ -26,15 +26,15 @@
     --color-green-rgb: 143, 220, 194;
     --color-cyan: #7fd3ff;
     --color-cyan-rgb: 127, 211, 255;
-    --color-blue: #7b95ff;
-    --color-blue-rgb: 123, 149, 255;
+    --color-blue: #8aa2ff;
+    --color-blue-rgb: 138, 162, 255;
     --color-purple: #c3a6ff;
     --color-purple-rgb: 195, 166, 255;
     --color-pink: #f0a6d8;
     --color-pink-rgb: 240, 166, 216;
 
     --color-accent: #5b7cff;
-    --color-accent-1: #7b95ff;
+    --color-accent-1: #8aa2ff;
     --color-accent-2: #a3b5ff;
 
     --background-primary: #010214;
@@ -59,28 +59,28 @@
 
     --text-normal: #d6ddf3;
     --text-muted: #9fb0e0;
-    --text-faint: #7482b8;
-    --text-accent: #7b95ff;
+    --text-faint: #93a3d8;
+    --text-accent: #8aa2ff;
     --text-accent-hover: #a3b5ff;
     --text-on-accent: #010214;
     --text-on-accent-inverted: #eef2ff;
     --text-selection: rgba(91, 124, 255, 0.35);
-    --caret-color: #5b7cff;
+    --caret-color: #8aa2ff;
 
     --h1-color: #eef2ff;
     --h2-color: #a3b5ff;
-    --h3-color: #7b95ff;
+    --h3-color: #8aa2ff;
     --h4-color: #9fb0e0;
     --h5-color: #9fb0e0;
-    --h6-color: #7482b8;
+    --h6-color: #93a3d8;
     --inline-title-color: #eef2ff;
     --bold-color: #eef2ff;
 
-    --link-color: #7b95ff;
+    --link-color: #8aa2ff;
     --link-color-hover: #a3b5ff;
     --link-external-color: #7fd3ff;
     --link-external-color-hover: #aee4ff;
-    --link-unresolved-color: #8494cc;
+    --link-unresolved-color: #93a3d8;
     --link-unresolved-opacity: 1;
 
     --tag-color: #a3b5ff;
@@ -93,24 +93,24 @@
     --blockquote-border-color: #5b7cff;
     --blockquote-color: #9fb0e0;
     --hr-color: #1f254f;
-    --list-marker-color: #7482b8;
-    --checklist-done-color: #7482b8;
-    --checkbox-border-color: #5f6ca8;
+    --list-marker-color: #93a3d8;
+    --checklist-done-color: #93a3d8;
+    --checkbox-border-color: #8494cc;
     --text-highlight-bg: rgba(245, 213, 138, 0.28);
     --highlight-background: rgba(245, 213, 138, 0.28);
 
     --code-background: #0a0c1f;
     --code-border-color: #1f254f;
     --code-normal: #d6ddf3;
-    --code-comment: #7482b8;
+    --code-comment: #98a0bd;
     --code-function: #7fd3ff;
     --code-important: #f2b590;
-    --code-keyword: #7b95ff;
+    --code-keyword: #8aa2ff;
     --code-operator: #9fb0e0;
     --code-property: #b7c6f2;
     --code-punctuation: #9fb0e0;
     --code-string: #8fdcc2;
-    --code-tag: #7b95ff;
+    --code-tag: #8aa2ff;
     --code-value: #f2b590;
 
     --callout-quote: #9fb0e0;
@@ -123,9 +123,9 @@
     --table-selection: rgba(91, 124, 255, 0.15);
 
     --graph-text: #9fb0e0;
-    --graph-line: #1f254f;
+    --graph-line: #3a4688;
     --graph-node: #5b7cff;
-    --graph-node-unresolved: #3a4688;
+    --graph-node-unresolved: #7482b8;
     --graph-node-focused: #eef2ff;
     --graph-node-tag: #8fdcc2;
     --graph-node-attachment: #f5d58a;
@@ -140,7 +140,7 @@
     --nav-heading-color: #9fb0e0;
     --icon-color: #9fb0e0;
     --icon-color-hover: #eef2ff;
-    --icon-color-active: #7b95ff;
+    --icon-color-active: #8aa2ff;
     --icon-color-focused: #eef2ff;
 
     --titlebar-background: #010214;
@@ -150,7 +150,7 @@
     --divider-color: #1f254f;
     --tab-outline-color: #1f254f;
     --tab-background-active: #0f1021;
-    --tab-text-color: #7482b8;
+    --tab-text-color: #9fb0e0;
     --tab-text-color-focused-active: #d6ddf3;
     --tab-text-color-focused-active-current: #eef2ff;
 

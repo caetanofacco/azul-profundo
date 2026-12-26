@@ -9,22 +9,27 @@
             --text-color-deemphasized: #9fb0e0 !important;
             --border-color: #1f254f !important;
             --border-color-deemphasized: #1f254f !important;
-            --border-color-interactive: #3a4688 !important;
+            --border-color-interactive: #7482b8 !important;
             --color-accent-primary: #5b7cff !important;
             --color-accent-primary-hover: #6f8cff !important;
-            --color-accent-primary-active: #7b95ff !important;
+            --color-accent-primary-active: #8aa2ff !important;
             --color-accent-primary-selected: #5b7cff !important;
             --button-text-color-primary: #010214 !important;
             --button-background-color-hover: #1c2553 !important;
             --button-background-color-active: #26326c !important;
             --button-text-color: #eef2ff !important;
-            --link-color: #7b95ff !important;
+            --link-color: #8aa2ff !important;
             --link-color-hover: #a3b5ff !important;
             --link-color-active: #a3b5ff !important;
             --focus-outline-color: #5b7cff !important;
             --input-background-color: #0f1021 !important;
             --popup-background-color: #0f1021 !important;
             --panel-background-color: #0f1021 !important;
+        }
+
+        ::placeholder {
+            color: #9fb0e0 !important;
+            opacity: 1 !important;
         }
     }
 }

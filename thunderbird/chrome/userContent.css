@@ -1,7 +1,7 @@
 @-moz-document url-prefix("imap:"), url-prefix("imap-message:"), url-prefix("mailbox:"), url-prefix("mailbox-message:"), url-prefix("ews:"), url-prefix("ews-message:"), url-prefix("news:"), url-prefix("news-message:"), url-prefix("file:") {
     html {
         --color-gray-90: #010214 !important;
-        --color-text-highlight-dark: #7b95ff !important;
+        --color-text-highlight-dark: #8aa2ff !important;
         --color-text-base-dark: #d6ddf3 !important;
     }
 }

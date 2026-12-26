@@ -25,11 +25,11 @@ Os arquivos prontos ficam em [Releases](https://github.com/caetanofacco/azul-pro
 | Superfícies e menus | `#0f1021` |
 | Bordas | `#1f254f` |
 | Destaque | `#5b7cff` |
-| Links e palavras-chave | `#7b95ff` |
+| Links e palavras-chave | `#8aa2ff` |
 | Texto forte | `#eef2ff` |
 | Texto | `#d6ddf3` |
 | Texto suave | `#9fb0e0` |
-| Comentários | `#7482b8` |
+| Comentários | `#98a0bd` |
 | Funções | `#7fd3ff` |
 | Strings | `#8fdcc2` |
 | Números | `#f2b590` |
@@ -39,7 +39,9 @@ Os arquivos prontos ficam em [Releases](https://github.com/caetanofacco/azul-pro
 
 ## Compatibilidade
 
-Testado no Linux com Firefox 162, Thunderbird 162, VS Code 1.151 e Obsidian 1.16. O tema muda somente as cores, sem alterar fontes nem ícones.
+Testado no Linux com Firefox 162, Thunderbird 162, VS Code 1.151 e Obsidian 1.16, e no Windows com o VS Code. O macOS ainda não foi testado.
+
+O tema muda somente as cores, sem alterar fontes nem ícones.
 
 ## Licença
 

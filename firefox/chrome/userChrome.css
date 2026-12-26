@@ -2,6 +2,7 @@
     --input-background-color: #0f1021 !important;
     --input-border-color: #1f254f !important;
     --focus-outline-color: #5b7cff !important;
+    --text-color-disabled: #93a3d8 !important;
 }
 
 menupopup {
@@ -18,4 +19,17 @@ menupopup > :is(menu, menuitem)[_moz-menuactive]:not([disabled]) {
 
 menupopup > menuseparator::before {
     border-color: #1f254f !important;
+}
+
+menupopup > :is(menu, menuitem)[disabled] {
+    color: #7482b8 !important;
+}
+
+::placeholder {
+    color: #9fb0e0 !important;
+    opacity: 1 !important;
+}
+
+.fxa-menu-sign-in-promo-link {
+    color: #eef2ff !important;
 }

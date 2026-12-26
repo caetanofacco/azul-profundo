@@ -11,7 +11,9 @@ Para testar a partir do código, abra `about:debugging#/runtime/this-firefox`, c
 
 ## Menus e Configurações (opcional)
 
-O tema não alcança o menu do botão direito, a busca da barra lateral nem as páginas internas, como as Configurações. Os arquivos da pasta `chrome` cuidam dessas partes.
+O tema não alcança o menu do botão direito, a busca da barra lateral nem as páginas internas, como as Configurações. Os arquivos da pasta `chrome` cuidam dessas partes. As abas, as barras e os menus principais já ficam azuis só com o tema.
+
+No macOS, o menu do botão direito é desenhado pelo sistema e deve continuar com a aparência padrão.
 
 1. Em `about:config`, mude `toolkit.legacyUserProfileCustomizations.stylesheets` para `true`.
 2. Em `about:support`, abra a **Pasta do perfil**.
@@ -19,3 +21,5 @@ O tema não alcança o menu do botão direito, a busca da barra lateral nem as p
 4. Reinicie o Firefox.
 
 Se você já tem esses arquivos no perfil, junte o conteúdo em vez de substituir. Atualizações do Firefox podem exigir ajustes neles.
+
+Para desfazer, apague os arquivos do tema da pasta `chrome` e reinicie o Firefox.

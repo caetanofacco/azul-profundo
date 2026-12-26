@@ -10,7 +10,7 @@
 
 ## Mensagens e Configurações (opcional)
 
-O tema não alcança o corpo das mensagens, a área de escrita nem as Configurações. O arquivo `chrome/userContent.css` cuida dessas partes.
+O tema não alcança o corpo das mensagens, a área de escrita nem as Configurações. O arquivo `chrome/userContent.css` cuida dessas partes e é recomendado para ter o visual completo.
 
 1. Em **Configurações > Geral**, abra o **Editor de configurações** no fim da página.
 2. Mude `toolkit.legacyUserProfileCustomizations.stylesheets` para `true`.
@@ -18,4 +18,6 @@ O tema não alcança o corpo das mensagens, a área de escrita nem as Configura�
 4. Copie a pasta `chrome` para dentro dela.
 5. Reinicie o Thunderbird.
 
-Se você já tem esse arquivo no perfil, junte o conteúdo em vez de substituir.
+Se você já tem esse arquivo no perfil, junte o conteúdo em vez de substituir. Atualizações do Thunderbird podem exigir ajustes nele.
+
+Para desfazer, apague o arquivo do tema da pasta `chrome` e reinicie o Thunderbird.
