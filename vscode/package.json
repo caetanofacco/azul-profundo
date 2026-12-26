@@ -1,0 +1,30 @@
+{
+    "name": "azul-profundo",
+    "displayName": "Azul Profundo",
+    "description": "Tema escuro e minimalista em azul profundo.",
+    "version": "1.0.0",
+    "icon": "icone.png",
+    "publisher": "caetanofacco",
+    "private": true,
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Azul Profundo",
+                "uiTheme": "vs-dark",
+                "path": "./themes/azul-profundo-color-theme.json"
+            }
+        ]
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/caetanofacco/azul-profundo.git",
+        "directory": "vscode"
+    }
+}

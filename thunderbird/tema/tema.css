@@ -1,0 +1,19 @@
+calendar-minimonth {
+    --mmMainBackground: #010214 !important;
+    --mmMainBorderColor: #1f254f !important;
+    --mmBoxBackground: #0f1021 !important;
+    --mmBoxBorderColor: #1f254f !important;
+    --mmBoxItemColor: #1f254f !important;
+    --mmDayColor: #d6ddf3 !important;
+    --mmDayOtherColor: #5f6ca8 !important;
+    --mmDayWeekColor: #7482b8 !important;
+}
+
+#folderTree li > .container > .name {
+    color: #9fb0e0;
+}
+
+#folderTree li.unread > .container > .name,
+#folderTree li.selected > .container > .name {
+    color: #eef2ff;
+}

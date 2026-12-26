@@ -1,0 +1,36 @@
+@-moz-document url-prefix("imap:"), url-prefix("imap-message:"), url-prefix("mailbox:"), url-prefix("mailbox-message:"), url-prefix("ews:"), url-prefix("ews-message:"), url-prefix("news:"), url-prefix("news-message:"), url-prefix("file:") {
+    html {
+        --color-gray-90: #010214 !important;
+        --color-text-highlight-dark: #7b95ff !important;
+        --color-text-base-dark: #d6ddf3 !important;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    @-moz-document url-prefix("about:blank?compose") {
+        html,
+        body:not([bgcolor]) {
+            background-color: #010214 !important;
+        }
+
+        body:not([text]) {
+            color: #d6ddf3 !important;
+        }
+    }
+}
+
+@-moz-document url-prefix("about:preferences"), url-prefix("about:accountsettings"), url-prefix("about:addons") {
+    :root {
+        --color-gray-60: #1f254f !important;
+        --color-gray-70: #1f254f !important;
+        --color-gray-80: #0f1021 !important;
+        --color-gray-90: #010214 !important;
+        --layout-background-0: #010214 !important;
+        --layout-background-1: #010214 !important;
+        --layout-background-2: #010214 !important;
+        --layout-background-3: #0f1021 !important;
+        --background-color-canvas: #010214 !important;
+        --in-content-page-background: #010214 !important;
+        --in-content-categories-background: #010214 !important;
+    }
+}

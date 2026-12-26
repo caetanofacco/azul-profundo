@@ -1,0 +1,21 @@
+# Azul Profundo para Firefox
+
+![Firefox com o tema Azul Profundo](../imagens/firefox.png)
+
+## Instalar
+
+1. Baixe `azul-profundo-firefox.xpi` em [Releases](https://github.com/caetanofacco/azul-profundo/releases).
+2. Abra o arquivo com o Firefox e confirme.
+
+Para testar a partir do código, abra `about:debugging#/runtime/this-firefox`, clique em **Carregar extensão temporária** e escolha `tema/manifest.json`. O tema sai quando o Firefox é fechado.
+
+## Menus e Configurações (opcional)
+
+O tema não alcança o menu do botão direito, a busca da barra lateral nem as páginas internas, como as Configurações. Os arquivos da pasta `chrome` cuidam dessas partes.
+
+1. Em `about:config`, mude `toolkit.legacyUserProfileCustomizations.stylesheets` para `true`.
+2. Em `about:support`, abra a **Pasta do perfil**.
+3. Copie a pasta `chrome` para dentro dela.
+4. Reinicie o Firefox.
+
+Se você já tem esses arquivos no perfil, junte o conteúdo em vez de substituir. Atualizações do Firefox podem exigir ajustes neles.

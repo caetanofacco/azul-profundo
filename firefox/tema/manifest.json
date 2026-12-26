@@ -1,0 +1,63 @@
+{
+  "manifest_version": 2,
+  "name": "Azul Profundo",
+  "version": "1.0",
+  "description": "Tema escuro e minimalista em azul profundo.",
+  "author": "Caetano Facco da Rosa",
+  "homepage_url": "https://caetanofacco.com",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "azul-profundo-firefox@caetanofacco.com",
+      "strict_min_version": "128.0"
+    }
+  },
+  "icons": {
+    "128": "icone.png"
+  },
+  "theme": {
+    "properties": {
+      "color_scheme": "dark",
+      "content_color_scheme": "dark"
+    },
+    "colors": {
+      "frame": "#010214",
+      "frame_inactive": "#010214",
+      "tab_background_text": "#9fb0e0",
+      "tab_text": "#eef2ff",
+      "tab_selected": "#0f1021",
+      "tab_line": "#5b7cff",
+      "tab_loading": "#5b7cff",
+      "tab_background_separator": "#010214",
+      "toolbar": "#010214",
+      "toolbar_text": "#9fb0e0",
+      "toolbar_top_separator": "#010214",
+      "toolbar_bottom_separator": "#1f254f",
+      "toolbar_vertical_separator": "#1f254f",
+      "toolbar_field": "#0f1021",
+      "toolbar_field_text": "#eef2ff",
+      "toolbar_field_border": "#1f254f",
+      "toolbar_field_focus": "#0f1021",
+      "toolbar_field_text_focus": "#eef2ff",
+      "toolbar_field_border_focus": "#5b7cff",
+      "toolbar_field_highlight": "rgba(91, 124, 255, 0.45)",
+      "toolbar_field_highlight_text": "#eef2ff",
+      "icons": "#9fb0e0",
+      "icons_attention": "#5b7cff",
+      "button_background_hover": "rgba(91, 124, 255, 0.12)",
+      "button_background_active": "rgba(91, 124, 255, 0.25)",
+      "popup": "#0f1021",
+      "popup_text": "#eef2ff",
+      "popup_border": "#1f254f",
+      "popup_highlight": "#1c2553",
+      "popup_highlight_text": "#eef2ff",
+      "sidebar": "#010214",
+      "sidebar_text": "#9fb0e0",
+      "sidebar_border": "#1f254f",
+      "sidebar_highlight": "#141b3d",
+      "sidebar_highlight_text": "#eef2ff",
+      "ntp_background": "#010214",
+      "ntp_card_background": "#0f1021",
+      "ntp_text": "#eef2ff"
+    }
+  }
+}

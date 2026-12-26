@@ -1,0 +1,21 @@
+:root {
+    --input-background-color: #0f1021 !important;
+    --input-border-color: #1f254f !important;
+    --focus-outline-color: #5b7cff !important;
+}
+
+menupopup {
+    --panel-background-color: #0f1021 !important;
+    --panel-border-color: #1f254f !important;
+    --panel-text-color: #eef2ff !important;
+    --panel-separator-color: #1f254f !important;
+}
+
+menupopup > :is(menu, menuitem)[_moz-menuactive]:not([disabled]) {
+    background-color: #1c2553 !important;
+    color: #eef2ff !important;
+}
+
+menupopup > menuseparator::before {
+    border-color: #1f254f !important;
+}
