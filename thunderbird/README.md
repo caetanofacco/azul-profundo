@@ -21,3 +21,15 @@ O tema não alcança o corpo das mensagens, a área de escrita nem as Configura�
 Se você já tem esse arquivo no perfil, junte o conteúdo em vez de substituir. Atualizações do Thunderbird podem exigir ajustes nele.
 
 Para desfazer, apague o arquivo do tema da pasta `chrome` e reinicie o Thunderbird.
+
+## Telas
+
+Imagens feitas com o arquivo opcional `userContent.css`.
+
+### Agenda
+
+![Agenda do Thunderbird na visão de mês](../imagens/thunderbird-agenda.png)
+
+### Escrita
+
+![Janela de escrita do Thunderbird](../imagens/thunderbird-escrita.png)

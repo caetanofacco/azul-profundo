@@ -23,3 +23,19 @@ No macOS, o menu do botão direito é desenhado pelo sistema e deve continuar co
 Se você já tem esses arquivos no perfil, junte o conteúdo em vez de substituir. Atualizações do Firefox podem exigir ajustes neles.
 
 Para desfazer, apague os arquivos do tema da pasta `chrome` e reinicie o Firefox.
+
+## Telas
+
+O menu do botão direito e as Configurações aparecem com os arquivos opcionais da pasta `chrome`. O tema não muda as cores dos sites: a página mostrada é um exemplo que já é escuro.
+
+### Menu principal
+
+![Menu principal do Firefox](../imagens/firefox-menu.png)
+
+### Menu do botão direito
+
+![Menu do botão direito em uma aba do Firefox](../imagens/firefox-contexto.png)
+
+### Configurações
+
+![Configurações do Firefox](../imagens/firefox-configuracoes.png)

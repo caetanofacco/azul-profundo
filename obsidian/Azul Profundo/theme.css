@@ -180,3 +180,11 @@
     background-repeat: no-repeat;
     background-size: 100% 2px;
 }
+
+body.theme-dark {
+    --canvas-color: #3a4688;
+    --mono-0: #010214;
+    --mono-100: #d6ddf3;
+    --mono-rgb-0: 1, 2, 20;
+    --mono-rgb-100: 214, 221, 243;
+}

@@ -37,3 +37,44 @@ calendar-day-label[relation="today"],
 #calendar-list > li > button.calendar-enable-button {
     background: #010214 !important;
 }
+
+[is="tree-view-table-body"] > .table-layout.selected {
+    --listbox-focused-selected-bg: #1c2553 !important;
+    --listbox-selected-color: #eef2ff !important;
+}
+
+.day-column-today .day-column-heading {
+    color: #a3b5ff !important;
+}
+
+#calendar-event-dialog,
+#calendar-event-dialog toolbox,
+#calendar-event-dialog toolbar,
+#calendar-event-dialog #status-bar,
+#messageArea {
+    background-color: #010214 !important;
+}
+
+splitter {
+    background-color: #0f1021 !important;
+    border-color: #1f254f !important;
+}
+
+.time-picker-more-control-label {
+    background-color: #1c2553 !important;
+    color: #eef2ff !important;
+}
+
+account-hub-container {
+    --link-color: #8aa2ff !important;
+}
+
+.donation-link,
+.resource-link,
+.btn-link {
+    color: #8aa2ff !important;
+}
+
+#bottom-events-box {
+    border-color: #1f254f !important;
+}

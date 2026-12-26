@@ -1,5 +1,5 @@
 @media (prefers-color-scheme: dark) {
-    @-moz-document url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:logins"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:debugging") {
+    @-moz-document url-prefix("about:preferences"), url-prefix("about:settings"), url-prefix("about:addons"), url-prefix("about:logins"), url-prefix("about:config"), url-prefix("about:support"), url-prefix("about:profiles"), url-prefix("about:debugging"), url-prefix("about:neterror"), url-prefix("about:certerror"), url-prefix("about:httpsonlyerror"), url-prefix("about:privatebrowsing") {
         :root {
             --background-color-canvas: #010214 !important;
             --background-color-box: #0f1021 !important;
@@ -25,6 +25,12 @@
             --input-background-color: #0f1021 !important;
             --popup-background-color: #0f1021 !important;
             --panel-background-color: #0f1021 !important;
+            --table-background-color: #0f1021 !important;
+            --table-border-color: #1f254f !important;
+            --table-header-background-color: #1c2553 !important;
+            --table-header-text-color: #eef2ff !important;
+            --table-row-background-color: #010214 !important;
+            --table-row-background-color-alternate: #0f1021 !important;
         }
 
         ::placeholder {

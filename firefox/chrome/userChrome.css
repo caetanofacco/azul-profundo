@@ -3,6 +3,15 @@
     --input-border-color: #1f254f !important;
     --focus-outline-color: #5b7cff !important;
     --text-color-disabled: #93a3d8 !important;
+    --color-accent-primary: #5b7cff !important;
+    --color-accent-primary-hover: #6f8cff !important;
+    --color-accent-primary-active: #8aa2ff !important;
+    --color-accent-primary-selected: #5b7cff !important;
+    --button-text-color-primary: #010214 !important;
+    --link-color: #8aa2ff !important;
+    --link-color-hover: #a3b5ff !important;
+    --link-color-active: #a3b5ff !important;
+    accent-color: #5b7cff !important;
 }
 
 menupopup {
@@ -31,5 +40,52 @@ menupopup > :is(menu, menuitem)[disabled] {
 }
 
 .fxa-menu-sign-in-promo-link {
+    color: #eef2ff !important;
+}
+
+.urlbarView-url,
+.urlbarView-action {
+    color: #8aa2ff !important;
+}
+
+.urlbarView-row[selected] .urlbarView-url,
+.urlbarView-row[selected] .urlbarView-action {
+    color: #eef2ff !important;
+}
+
+#places,
+#placesView,
+#placesToolbar,
+#placesView > splitter,
+.placesTree {
+    background-color: #010214 !important;
+    color: #d6ddf3 !important;
+    border-color: #1f254f !important;
+}
+
+.placesTree treecol {
+    appearance: none !important;
+    background-color: #0f1021 !important;
+    color: #9fb0e0 !important;
+    border-color: #1f254f !important;
+}
+
+.placesTree treecol > .treecol-text {
+    color: inherit !important;
+}
+
+.placesTree > treechildren::-moz-tree-row(odd) {
+    background-color: #010214 !important;
+}
+
+.placesTree > treechildren::-moz-tree-row(selected) {
+    background-color: #1c2553 !important;
+}
+
+.placesTree > treechildren::-moz-tree-cell-text {
+    color: #d6ddf3 !important;
+}
+
+.placesTree > treechildren::-moz-tree-cell-text(selected) {
     color: #eef2ff !important;
 }

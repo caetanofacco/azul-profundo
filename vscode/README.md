@@ -8,6 +8,16 @@
 2. Em **Extensões**, abra o menu `...` e escolha **Instalar do VSIX**.
 3. Abra **Preferências: Tema de Cores** e selecione **Azul Profundo**.
 
+## Telas
+
+### Diferenças do Git
+
+![Comparação de arquivos no VS Code](https://raw.githubusercontent.com/caetanofacco/azul-profundo/main/imagens/vscode-diferencas.png)
+
+### Paleta de comandos
+
+![Paleta de comandos do VS Code](https://raw.githubusercontent.com/caetanofacco/azul-profundo/main/imagens/vscode-paleta.png)
+
 ## Gerar o arquivo
 
 ```

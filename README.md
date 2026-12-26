@@ -6,6 +6,8 @@ Tema escuro e minimalista em azul profundo para Firefox, Thunderbird, VS Code e 
 
 ![Azul Profundo no Firefox, Thunderbird, VS Code e Obsidian](imagens/conjunto.png)
 
+Mais imagens: [Firefox](firefox/README.md#telas), [Thunderbird](thunderbird/README.md#telas), [VS Code](vscode/README.md#telas) e [Obsidian](obsidian/README.md#telas).
+
 ## Instalação
 
 Os arquivos prontos ficam em [Releases](https://github.com/caetanofacco/azul-profundo/releases).
