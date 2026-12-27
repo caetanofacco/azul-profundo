@@ -4,8 +4,9 @@
 
 ## Instalar
 
-1. Baixe `azul-profundo-firefox.xpi` em [Releases](https://github.com/caetanofacco/azul-profundo/releases).
-2. Abra o arquivo com o Firefox e confirme.
+Abra a [página do tema](https://addons.mozilla.org/firefox/addon/azul-profundo-tema/) no Firefox e clique no botão de instalar.
+
+Para instalar manualmente, baixe `azul-profundo-firefox.xpi` em [Releases](https://github.com/caetanofacco/azul-profundo/releases), abra o arquivo com o Firefox e confirme.
 
 Para testar a partir do código, abra `about:debugging#/runtime/this-firefox`, clique em **Carregar extensão temporária** e escolha `tema/manifest.json`. O tema sai quando o Firefox é fechado.
 

@@ -4,9 +4,10 @@
 
 ## Instalar
 
-1. Baixe `azul-profundo-thunderbird.xpi` em [Releases](https://github.com/caetanofacco/azul-profundo/releases).
-2. No Thunderbird, abra **Extensões e temas**.
-3. Clique na engrenagem, escolha **Instalar extensão de um arquivo** e selecione o `.xpi`.
+1. No Thunderbird, abra **Extensões e temas**.
+2. Procure por **Azul Profundo** e clique em **Adicionar ao Thunderbird**.
+
+Para instalar manualmente, baixe `azul-profundo-thunderbird.xpi` em [Releases](https://github.com/caetanofacco/azul-profundo/releases). Em **Extensões e temas**, clique na engrenagem, escolha **Instalar extensão de um arquivo** e selecione o `.xpi`.
 
 ## Mensagens e Configurações (opcional)
 

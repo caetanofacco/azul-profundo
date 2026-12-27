@@ -12,7 +12,7 @@ Mais imagens: [Firefox](firefox/README.md#telas), [Thunderbird](thunderbird/READ
 
 ## Instalação
 
-O tema do VS Code está no [Marketplace](https://marketplace.visualstudio.com/items?itemName=caetanofacco.azul-profundo) e o do Obsidian na [loja de temas](https://community.obsidian.md/themes/azul-profundo).
+O tema está disponível nas lojas do [Firefox](https://addons.mozilla.org/firefox/addon/azul-profundo-tema/), do [Obsidian](https://community.obsidian.md/themes/azul-profundo), do [Thunderbird](https://addons.thunderbird.net/thunderbird/addon/azul-profundo-tema/) e do [VS Code](https://marketplace.visualstudio.com/items?itemName=caetanofacco.azul-profundo).
 
 Para instalar manualmente, os arquivos prontos ficam em [Releases](https://github.com/caetanofacco/azul-profundo/releases).
 
