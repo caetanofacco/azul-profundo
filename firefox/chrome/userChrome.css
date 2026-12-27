@@ -1,109 +1,111 @@
-:root {
-    --input-background-color: #0f1021 !important;
-    --input-border-color: #1f254f !important;
-    --focus-outline-color: #5b7cff !important;
-    --text-color-disabled: #93a3d8 !important;
-    --color-accent-primary: #5b7cff !important;
-    --color-accent-primary-hover: #6f8cff !important;
-    --color-accent-primary-active: #8aa2ff !important;
-    --color-accent-primary-selected: #5b7cff !important;
-    --button-text-color-primary: #010214 !important;
-    --button-background-color-hover: #1c2553 !important;
-    --button-background-color-active: #26326c !important;
-    --tab-background-color-hover: #1c2553 !important;
-    --link-color: #8aa2ff !important;
-    --link-color-hover: #a3b5ff !important;
-    --link-color-active: #a3b5ff !important;
-    accent-color: #5b7cff !important;
-    --organizer-color: #d6ddf3 !important;
-    --organizer-deemphasized-color: #9fb0e0 !important;
-    --organizer-toolbar-background: #010214 !important;
-    --organizer-pane-background: #010214 !important;
-    --organizer-content-background: #010214 !important;
-    --organizer-hover-background: #0f1021 !important;
-    --organizer-hover-color: #eef2ff !important;
-    --organizer-selected-background: #1c2553 !important;
-    --organizer-selected-color: #eef2ff !important;
-    --organizer-focus-selected-background: #1c2553 !important;
-    --organizer-focus-selected-color: #eef2ff !important;
-    --organizer-outline-color: #5b7cff !important;
-    --organizer-border-color: #1f254f !important;
-    --organizer-separator-color: #1f254f !important;
-    --organizer-pane-field-border-color: #1f254f !important;
-}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --input-background-color: #0f1021 !important;
+        --input-border-color: #1f254f !important;
+        --focus-outline-color: #5b7cff !important;
+        --text-color-disabled: #93a3d8 !important;
+        --color-accent-primary: #5b7cff !important;
+        --color-accent-primary-hover: #6f8cff !important;
+        --color-accent-primary-active: #8aa2ff !important;
+        --color-accent-primary-selected: #5b7cff !important;
+        --button-text-color-primary: #010214 !important;
+        --button-background-color-hover: #1c2553 !important;
+        --button-background-color-active: #26326c !important;
+        --tab-background-color-hover: #1c2553 !important;
+        --link-color: #8aa2ff !important;
+        --link-color-hover: #a3b5ff !important;
+        --link-color-active: #a3b5ff !important;
+        accent-color: #5b7cff !important;
+        --organizer-color: #d6ddf3 !important;
+        --organizer-deemphasized-color: #9fb0e0 !important;
+        --organizer-toolbar-background: #010214 !important;
+        --organizer-pane-background: #010214 !important;
+        --organizer-content-background: #010214 !important;
+        --organizer-hover-background: #0f1021 !important;
+        --organizer-hover-color: #eef2ff !important;
+        --organizer-selected-background: #1c2553 !important;
+        --organizer-selected-color: #eef2ff !important;
+        --organizer-focus-selected-background: #1c2553 !important;
+        --organizer-focus-selected-color: #eef2ff !important;
+        --organizer-outline-color: #5b7cff !important;
+        --organizer-border-color: #1f254f !important;
+        --organizer-separator-color: #1f254f !important;
+        --organizer-pane-field-border-color: #1f254f !important;
+    }
 
-menupopup {
-    --panel-background-color: #0f1021 !important;
-    --panel-border-color: #1f254f !important;
-    --panel-text-color: #eef2ff !important;
-    --panel-separator-color: #1f254f !important;
-}
+    menupopup {
+        --panel-background-color: #0f1021 !important;
+        --panel-border-color: #1f254f !important;
+        --panel-text-color: #eef2ff !important;
+        --panel-separator-color: #1f254f !important;
+    }
 
-menupopup > :is(menu, menuitem)[_moz-menuactive]:not([disabled]) {
-    background-color: #1c2553 !important;
-    color: #eef2ff !important;
-}
+    menupopup > :is(menu, menuitem)[_moz-menuactive]:not([disabled]) {
+        background-color: #1c2553 !important;
+        color: #eef2ff !important;
+    }
 
-menupopup > menuseparator::before {
-    border-color: #1f254f !important;
-}
+    menupopup > menuseparator::before {
+        border-color: #1f254f !important;
+    }
 
-menupopup > :is(menu, menuitem)[disabled] {
-    color: #7482b8 !important;
-}
+    menupopup > :is(menu, menuitem)[disabled] {
+        color: #7482b8 !important;
+    }
 
-::placeholder {
-    color: #9fb0e0 !important;
-    opacity: 1 !important;
-}
+    ::placeholder {
+        color: #9fb0e0 !important;
+        opacity: 1 !important;
+    }
 
-.fxa-menu-sign-in-promo-link {
-    color: #eef2ff !important;
-}
+    .fxa-menu-sign-in-promo-link {
+        color: #eef2ff !important;
+    }
 
-.urlbarView-url,
-.urlbarView-action {
-    color: #8aa2ff !important;
-}
+    .urlbarView-url,
+    .urlbarView-action {
+        color: #8aa2ff !important;
+    }
 
-.urlbarView-row:is(:hover, [selected]) .urlbarView-url,
-.urlbarView-row:is(:hover, [selected]) .urlbarView-action {
-    color: #eef2ff !important;
-}
+    .urlbarView-row:is(:hover, [selected]) .urlbarView-url,
+    .urlbarView-row:is(:hover, [selected]) .urlbarView-action {
+        color: #eef2ff !important;
+    }
 
-#places,
-#placesView,
-#placesToolbar,
-#placesView > splitter,
-.placesTree {
-    background-color: #010214 !important;
-    color: #d6ddf3 !important;
-    border-color: #1f254f !important;
-}
+    #places,
+    #placesView,
+    #placesToolbar,
+    #placesView > splitter,
+    .placesTree {
+        background-color: #010214 !important;
+        color: #d6ddf3 !important;
+        border-color: #1f254f !important;
+    }
 
-.placesTree treecol {
-    appearance: none !important;
-    background-color: #0f1021 !important;
-    color: #9fb0e0 !important;
-    border-color: #1f254f !important;
-}
+    .placesTree treecol {
+        appearance: none !important;
+        background-color: #0f1021 !important;
+        color: #9fb0e0 !important;
+        border-color: #1f254f !important;
+    }
 
-.placesTree treecol > .treecol-text {
-    color: inherit !important;
-}
+    .placesTree treecol > .treecol-text {
+        color: inherit !important;
+    }
 
-.placesTree > treechildren::-moz-tree-row(odd) {
-    background-color: #010214 !important;
-}
+    .placesTree > treechildren::-moz-tree-row(odd) {
+        background-color: #010214 !important;
+    }
 
-.placesTree > treechildren::-moz-tree-row(selected) {
-    background-color: #1c2553 !important;
-}
+    .placesTree > treechildren::-moz-tree-row(selected) {
+        background-color: #1c2553 !important;
+    }
 
-.placesTree > treechildren::-moz-tree-cell-text {
-    color: #d6ddf3 !important;
-}
+    .placesTree > treechildren::-moz-tree-cell-text {
+        color: #d6ddf3 !important;
+    }
 
-.placesTree > treechildren::-moz-tree-cell-text(selected) {
-    color: #eef2ff !important;
+    .placesTree > treechildren::-moz-tree-cell-text(selected) {
+        color: #eef2ff !important;
+    }
 }
