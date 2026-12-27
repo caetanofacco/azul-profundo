@@ -8,7 +8,8 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "azul-profundo-thunderbird@caetanofacco.com",
-      "strict_min_version": "128.0"
+      "strict_min_version": "128.0",
+      "strict_max_version": "166.*"
     }
   },
   "theme": {
