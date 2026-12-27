@@ -5,6 +5,10 @@
     "version": "1.0.0",
     "icon": "icone.png",
     "publisher": "caetanofacco",
+    "author": {
+        "name": "Caetano Facco da Rosa",
+        "url": "https://caetanofacco.com"
+    },
     "private": true,
     "engines": {
         "vscode": "^1.80.0"
