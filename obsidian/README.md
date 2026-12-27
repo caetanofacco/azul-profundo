@@ -13,6 +13,13 @@ A versão publicada na loja do Obsidian fica no repositório [azul-profundo-obsi
 
 O tema vale para o modo escuro. O modo claro continua com as cores padrão do Obsidian.
 
+## Installation
+
+1. In **Settings > Appearance**, select the dark mode.
+2. Under **Themes**, click **Manage**, search for **Azul Profundo** and click **Install and use**.
+
+To install it manually, download `azul-profundo-obsidian.zip` from [Releases](https://github.com/caetanofacco/azul-profundo/releases), extract the `Azul Profundo` folder into `.obsidian/themes` inside your vault, and select the theme in **Settings > Appearance**.
+
 ## Telas
 
 ### Código e tabelas

@@ -1,8 +1,8 @@
 {
     "name": "azul-profundo",
     "displayName": "Azul Profundo",
-    "description": "Tema escuro e minimalista em azul profundo.",
-    "version": "1.0.0",
+    "description": "Tema escuro e minimalista em azul profundo. A deep blue, minimalist dark theme.",
+    "version": "1.0.1",
     "icon": "icone.png",
     "publisher": "caetanofacco",
     "author": {
@@ -16,6 +16,20 @@
     "categories": [
         "Themes"
     ],
+    "keywords": [
+        "theme",
+        "dark",
+        "dark-theme",
+        "blue",
+        "navy",
+        "minimalist",
+        "azul",
+        "escuro"
+    ],
+    "galleryBanner": {
+        "color": "#010214",
+        "theme": "dark"
+    },
     "contributes": {
         "themes": [
             {
@@ -26,6 +40,10 @@
         ]
     },
     "license": "MIT",
+    "homepage": "https://github.com/caetanofacco/azul-profundo#readme",
+    "bugs": {
+        "url": "https://github.com/caetanofacco/azul-profundo/issues"
+    },
     "repository": {
         "type": "git",
         "url": "https://github.com/caetanofacco/azul-profundo.git",
