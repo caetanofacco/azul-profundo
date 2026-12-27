@@ -8,7 +8,7 @@ Feito por [Caetano Facco da Rosa](https://caetanofacco.com), com as cores do meu
 
 ![Azul Profundo no Firefox, Obsidian, Thunderbird e VS Code](imagens/conjunto.png)
 
-Mais imagens: [Firefox](firefox/README.md#telas), [Obsidian](obsidian/README.md#telas), [Thunderbird](thunderbird/README.md#telas) e [VS Code](vscode/README.md#telas).
+Mais imagens: [Firefox](firefox/README.md#telas), [Obsidian](obsidian/README.md#telas), [Thunderbird](thunderbird/README.md#telas) e [VS Code](vscode/README.md#screenshots).
 
 ## Instalação
 
