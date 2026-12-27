@@ -78,3 +78,11 @@ account-hub-container {
 #bottom-events-box {
     border-color: #1f254f !important;
 }
+
+.button.button-primary:not([disabled]):hover {
+    background-color: #6f8cff !important;
+}
+
+.button.button-primary:not([disabled]):active {
+    background-color: #8aa2ff !important;
+}

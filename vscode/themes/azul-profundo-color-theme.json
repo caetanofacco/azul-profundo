@@ -181,7 +181,7 @@
         "commandCenter.background": "#010214",
         "commandCenter.border": "#1f254f",
         "commandCenter.debuggingBackground": "#01021442",
-        "commandCenter.foreground": "#9fb0e0",
+        "commandCenter.foreground": "#eef2ff",
         "commandCenter.inactiveBorder": "#7482b840",
         "commandCenter.inactiveForeground": "#9fb0e0",
         "commentsView.resolvedIcon": "#93a3d8",

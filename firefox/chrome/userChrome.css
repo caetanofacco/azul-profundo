@@ -8,6 +8,9 @@
     --color-accent-primary-active: #8aa2ff !important;
     --color-accent-primary-selected: #5b7cff !important;
     --button-text-color-primary: #010214 !important;
+    --button-background-color-hover: #1c2553 !important;
+    --button-background-color-active: #26326c !important;
+    --tab-background-color-hover: #1c2553 !important;
     --link-color: #8aa2ff !important;
     --link-color-hover: #a3b5ff !important;
     --link-color-active: #a3b5ff !important;
