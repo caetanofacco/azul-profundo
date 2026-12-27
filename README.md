@@ -2,7 +2,7 @@
 
 Tema escuro e minimalista em azul profundo para Firefox, Obsidian, Thunderbird e VS Code.
 
-*A deep blue, minimalist dark theme for Firefox, Obsidian, Thunderbird and VS Code.*
+*A minimalist dark theme in deep blue for Firefox, Obsidian, Thunderbird and VS Code.*
 
 Feito por [Caetano Facco da Rosa](https://caetanofacco.com), com as cores do meu site.
 

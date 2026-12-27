@@ -1,6 +1,6 @@
 # Azul Profundo for VS Code
 
-A deep blue, minimalist dark theme for VS Code. "Azul Profundo" means "Deep Blue" in Portuguese.
+A minimalist dark theme in deep blue for VS Code. "Azul Profundo" means "Deep Blue" in Portuguese.
 
 Made by [Caetano Facco da Rosa](https://caetanofacco.com). Also available for Firefox, Obsidian and Thunderbird in the [azul-profundo](https://github.com/caetanofacco/azul-profundo) repository.
 
