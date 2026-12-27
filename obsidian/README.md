@@ -4,9 +4,12 @@
 
 ## Instalar
 
-1. Baixe `azul-profundo-obsidian.zip` em [Releases](https://github.com/caetanofacco/azul-profundo/releases).
-2. Extraia a pasta `Azul Profundo` em `.obsidian/themes`, dentro do seu cofre.
-3. Em **Configurações > Aparência**, selecione o modo escuro e o tema **Azul Profundo**.
+1. Em **Configurações > Aparência**, selecione o modo escuro.
+2. Em **Temas**, clique em **Gerenciar**, procure por **Azul Profundo** e clique em **Instalar e usar**.
+
+Para instalar manualmente, baixe `azul-profundo-obsidian.zip` em [Releases](https://github.com/caetanofacco/azul-profundo/releases), extraia a pasta `Azul Profundo` em `.obsidian/themes`, dentro do seu cofre, e selecione o tema em **Configurações > Aparência**.
+
+A versão publicada na loja do Obsidian fica no repositório [azul-profundo-obsidian](https://github.com/caetanofacco/azul-profundo-obsidian).
 
 O tema vale para o modo escuro. O modo claro continua com as cores padrão do Obsidian.
 
