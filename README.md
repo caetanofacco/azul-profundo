@@ -39,12 +39,6 @@ Os arquivos prontos ficam em [Releases](https://github.com/caetanofacco/azul-pro
 | Avisos | `#f5d58a` |
 | Erros | `#ff7b93` |
 
-## Compatibilidade
-
-Testado no Linux com Firefox 162, Thunderbird 162, VS Code 1.151 e Obsidian 1.16, e no Windows com o VS Code. O macOS ainda não foi testado.
-
-O tema muda somente as cores, sem alterar fontes nem ícones.
-
 ## Licença
 
 [MIT](LICENSE)
